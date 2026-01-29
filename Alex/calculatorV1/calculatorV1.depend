@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1769533849 source:c:\users\landm\onedrive\desktop\home\codes\home - calculator\calculatorv1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1769642318 source:c:\users\s3836467\downloads\alex\calculatorv1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1769647626 source:c:\users\s3836467\downloads\alex\calculatorv1\calculatorv1.03.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
